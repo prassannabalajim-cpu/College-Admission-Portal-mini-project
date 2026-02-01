@@ -1,4 +1,4 @@
-# J.J. College of Institutions - Admission Portal 2026
+# ABC College of Institutions - Admission Portal 2026
 
 A desktop application built with **Python** and **Tkinter** to manage student enrollments.
 
